@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anova Movie</title>
+    <meta name="description" content="Anova Anime and Movie Streaming Platform with rich discovery, watch experience, and management" />
+    <meta property="og:title" content="Anova Movie" />
+    <meta property="og:description" content="Anova Anime and Movie Streaming Platform with rich discovery, watch experience, and management" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    
+    <!-- Preconnect and DNS prefetch tags for external media & API connections -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+  </head>
+  <body style="background:#050812;">
+    <div
+      id="real-page-preloader"
+      style="position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#050812;user-select:none;"
+    >
+      <img
+        src="/assets/aistudio/IMG_1365_7407b32a.jpeg"
+        alt=""
+        aria-hidden="true"
+        style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0.16;filter:blur(4px);transform:scale(1.05);pointer-events:none;"
+      />
+      <div
+        aria-hidden="true"
+        style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(3,6,15,0.65),rgba(5,8,18,0.7),rgba(3,6,15,0.85));pointer-events:none;"
+      ></div>
+      <img
+        src="/assets/aistudio/IMG_1364_eec648a1.gif"
+        alt="Loading..."
+        style="position:relative;z-index:10;width:112px;height:auto;object-fit:contain;mix-blend-mode:screen;pointer-events:none;"
+      />
+    </div>
+    <script>
+      (function () {
+        var el = document.getElementById('real-page-preloader');
+        if (!el) return;
+        function hide() {
+          if (el && el.parentNode) el.parentNode.removeChild(el);
+        }
+        if (document.readyState === 'complete') {
+          hide();
+        } else {
+          window.addEventListener('load', hide, { once: true });
+        }
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
